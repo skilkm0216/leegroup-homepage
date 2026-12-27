@@ -865,7 +865,15 @@ html[data-lang="en"] .ko,html[data-lang="ko"] .en{display:none!important}
 
 <style>
 footer{background:var(--deep);color:#9FB0CE;padding:52px 0 56px;font-size:.93rem;border-top:1px solid rgba(233,212,156,.35)}
-footer .wrap{display:flex;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;align-items:end}
+footer .wrap{display:flex;justify-content:space-between;gap:26px 40px;flex-wrap:wrap;align-items:center}
+footer .fl,footer .fr{display:flex;align-items:center;gap:18px}
+footer .badge,footer .uni{background:#fff;border-radius:15px;flex:none;box-shadow:0 0 0 1px rgba(233,212,156,.5)}
+footer .badge{width:60px;height:60px;display:grid;place-items:center}
+footer .badge img{height:44px;width:auto;display:block}
+footer .uni{display:block;padding:8px 11px;line-height:0}
+footer .uni img{height:44px;width:auto;display:block}
+footer p{margin:0}
+@media (max-width:700px){footer .fr{width:100%;justify-content:space-between}}
 footer b{display:block;font:600 1.4rem/1 var(--display);letter-spacing:-.02em;color:#fff;margin-bottom:8px}
 footer nav{display:flex;gap:6px 22px;flex-wrap:wrap}
 footer a{color:var(--gold-lt);text-decoration:none}
@@ -873,9 +881,13 @@ footer a:hover{text-decoration:underline}
 </style>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button type="button" aria-label="Close">×</button><img alt=""></div>
 <footer><div class="wrap">
-  <div><b>LEE Group</b>Leading-edge Energy materials and Electronics<br><span class="en">The Catholic University of Korea</span><span class="ko">가톨릭대학교</span></div>
-  <div>
+  <div class="fl">
+    <span class="badge"><img src="img/logo-mark.png" alt=""></span>
+    <div><b>LEE Group</b>Leading-edge Energy materials and Electronics<br><span class="en">The Catholic University of Korea</span><span class="ko">가톨릭대학교</span></div>
+  </div>
+  <div class="fr">
     <p>© 2026 LEE Group</p>
+    <span class="uni"><img src="img/emblem/cuk.jpg" alt="Symbol mark of The Catholic University of Korea"></span>
   </div>
 </div></footer>
 
